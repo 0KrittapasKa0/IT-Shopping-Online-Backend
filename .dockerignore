@@ -1,0 +1,14 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!mvnw
+!mvnw.cmd
+**.jar
+*.class
+*.log
+.git
+.gitignore
+.vscode
+.idea
+*.md
+HELP.md
+project_manual.md.resolved
